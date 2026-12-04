@@ -281,9 +281,9 @@ images and deploy them to EC2.
 
 ## Author
 
-**Your Name**
+**Parate Prem**
 
--   GitHub: https://github.com/YOUR_GITHUB_USERNAME
+-   GitHub: https://github.com/prem3706
 
 ------------------------------------------------------------------------
 
